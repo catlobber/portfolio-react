@@ -30,5 +30,10 @@ npm run lint
 npm run build
 ```
 
-The contact form performs client-side validation and shows a confirmation
-message; it does not send messages to a backend.
+The contact form validates submissions in the browser and sends them to
+`POST /api/contact`. The endpoint validates each field again and saves the name,
+email, topic, and message to the Prisma `Form` table.
+
+Set `DATABASE_URL` to your PostgreSQL connection string in Vercel's project
+environment variables. Vercel runs `prisma migrate deploy` during its build;
+the same variable is required when running that deployment build locally.
