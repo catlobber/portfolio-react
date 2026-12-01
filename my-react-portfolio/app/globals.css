@@ -5,8 +5,8 @@
   --muted: #64677e;
   --paper: #fbfbff;
   --surface: #eef0ff;
-  --accent: #32CD32;
-  --blue: #5b5ce2;
+  --accent: #ddc04c;
+  --blue: #68cdfe;
   --line: #e2e4f2;
   --serif: Georgia, "Times New Roman", serif;
   --sans: "DM Sans", Arial, sans-serif;
@@ -173,7 +173,7 @@ h1 {
 
 h1 span,
 h2 em {
-  color: var(--blue);
+  color: #d17d5b;
   font-family: var(--serif);
   font-weight: 400;
 }
@@ -204,8 +204,8 @@ h2 em {
 }
 
 .button-primary {
-  color: #20233a;
-  background: #32CD32;
+  color: #000;
+  background: #fff;
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
@@ -576,9 +576,13 @@ h2 {
 .dark-mode .primary-navigation {
   background: var(--paper);
 }
+.dark-mode .button-primary {
+  color: #000;
+  background: #ddc04c;
+}
 .dark-mode .tag-list li {
   color: #20233a;
-  background: #32CD32;
+  background: #ddc04c;
 }
 
 .sr-only {
