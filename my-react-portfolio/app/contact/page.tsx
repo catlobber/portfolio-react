@@ -32,8 +32,18 @@ export default function ContactPage() {
             <a href="mailto:darryleason4@gmail.com">darryleason4@gmail.com</a>
           </p>
           <p>
-            <a href="https://github.com/" rel="noreferrer">
+            <a href="https://github.com/">
               GitHub profile
+            </a>
+          </p>
+          <p>
+            <a href="https://drive.google.com/file/d/1vliIM33KEfGHJirYSNNbIy0bOtEhf_0j/view?usp=drive_link">
+              My resume
+            </a>
+          </p>
+          <p>
+            <a href="https://www.linkedin.com/in/darryl-eason-069608355/">
+              LinkedIn profile
             </a>
           </p>
         </section>
