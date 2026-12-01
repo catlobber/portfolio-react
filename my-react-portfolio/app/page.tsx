@@ -7,7 +7,7 @@ export default function Home() {
       <section className="hero container" aria-labelledby="hero-title">
         <div className="hero-copy">
           <h1 id="hero-title">
-            Computer science student building <span>useful things.</span>
+            Driven by <span>doing.</span>
           </h1>
           <p className="hero-description">
             I’m Darryl, an honors computer science student at the University of
@@ -25,8 +25,8 @@ export default function Home() {
         <div className="hero-visual">
           <div className="image-frame">
             <Image
-              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
-              alt="A laptop showing code on a desk"
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85"
+              alt="A developer working with code on a computer"
               width={1200}
               height={1121}
               priority

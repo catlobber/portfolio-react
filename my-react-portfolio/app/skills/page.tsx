@@ -49,7 +49,7 @@ export default function SkillsPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Tools I use to <span>make things.</span>
+          Tools I use to <span>craft software.</span>
         </h1>
         <p>
           A practical mix of languages, frameworks, databases, and developer

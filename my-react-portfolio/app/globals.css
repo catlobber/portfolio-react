@@ -5,7 +5,7 @@
   --muted: #64677e;
   --paper: #fbfbff;
   --surface: #eef0ff;
-  --accent: #ffd166;
+  --accent: #32CD32;
   --blue: #5b5ce2;
   --line: #e2e4f2;
   --serif: Georgia, "Times New Roman", serif;
@@ -204,8 +204,8 @@ h2 em {
 }
 
 .button-primary {
-  color: var(--ink);
-  background: var(--accent);
+  color: #20233a;
+  background: #32CD32;
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
@@ -575,6 +575,10 @@ h2 {
 }
 .dark-mode .primary-navigation {
   background: var(--paper);
+}
+.dark-mode .tag-list li {
+  color: #20233a;
+  background: #32CD32;
 }
 
 .sr-only {
