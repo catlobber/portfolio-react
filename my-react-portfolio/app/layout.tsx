@@ -24,9 +24,6 @@ export default function RootLayout({
       <body>
         <SiteHeader />
         {children}
-        <footer className="site-footer container">
-          <span>2026 Darryl Eason</span>
-        </footer>
       </body>
     </html>
   );

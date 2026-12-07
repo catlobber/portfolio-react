@@ -10,7 +10,7 @@ export default function ExperiencePage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Learning, working, <span>growing.</span>
+          Learning, Working, <span>Growing.</span>
         </h1>
         <p>
           My education and internship experience have given me a foundation in
@@ -42,38 +42,7 @@ export default function ExperiencePage() {
           </div>
         </article>
       </section>
-      <section className="content-card" aria-labelledby="coursework-title">
-        <h2 id="coursework-title">Relevant coursework</h2>
-        <table className="data-table">
-          <caption>Computer science courses from my degree program.</caption>
-          <thead>
-            <tr>
-              <th scope="col">Course area</th>
-              <th scope="col">Selected coursework</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Software</td>
-              <td>
-                Intro to Web Development, AI Software Development, Software
-                Engineering
-              </td>
-            </tr>
-            <tr>
-              <td>Algorithms</td>
-              <td>
-                Design and Analysis of Algorithms, Data Structures and
-                Algorithms
-              </td>
-            </tr>
-            <tr>
-              <td>Systems</td>
-              <td>Computer Organization and Architecture</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
+
     </main>
   );
 }

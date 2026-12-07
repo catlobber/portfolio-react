@@ -49,7 +49,7 @@ export default function SkillsPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Tools I use to <span>craft software.</span>
+          Tools I Use To <span>Craft Software.</span>
         </h1>
         <p>
           A practical mix of languages, frameworks, databases, and developer
@@ -67,13 +67,6 @@ export default function SkillsPage() {
             </ul>
           </article>
         ))}
-        <article className="content-card">
-          <h2>Education snapshot</h2>
-          <p>
-            B.S. in Computer Science, with honors, at the University of Memphis.
-            Expected graduation: December 2026. Current GPA: 3.95.
-          </p>
-        </article>
       </section>
     </main>
   );

@@ -7,16 +7,10 @@ export const metadata: Metadata = {
 
 const awards = [
   {
-    title: "With Honors",
+    title: "Graduated With Honors & 3.95 GPA",
     description:
-      "Working toward a Bachelor of Science in Computer Science with honors at the University of Memphis.",
-    detail: "Expected graduation · December 2026",
-  },
-  {
-    title: "3.95 GPA",
-    description:
-      "Maintaining a strong academic record while completing coursework in algorithms, software engineering, AI, and systems.",
-    detail: "University of Memphis",
+      "Completed a B.S. in Computer Science with honors at the University of Memphis.",
+    detail: "December 2026",
   },
   {
     title: "149M+ records validated",
@@ -31,7 +25,7 @@ export default function AwardsPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Achievements I’m <span>proud of.</span>
+          Achievements I’m <span>Proud Of.</span>
         </h1>
         <p>
           A few accomplishments from my computer science education and

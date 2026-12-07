@@ -7,7 +7,7 @@ export default function Home() {
       <section className="hero container" aria-labelledby="hero-title">
         <div className="hero-copy">
           <h1 id="hero-title">
-            Driven by <span>doing.</span>
+            Driven By <span>Doing.</span>
           </h1>
           <p className="hero-description">
             I’m Darryl, an honors computer science student at the University of
@@ -39,9 +39,9 @@ export default function Home() {
       <section className="intro container" aria-labelledby="intro-title">
         <div className="intro-content">
           <h2 id="intro-title">
-            Learning by doing,
+            Learning By Doing,
             <br />
-            <em>one project at a time.</em>
+            <em>One Project At A Time.</em>
           </h2>
           <div className="intro-detail">
             <p>

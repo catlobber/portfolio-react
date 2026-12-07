@@ -33,7 +33,7 @@ export default function InterestsPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Things that keep me <span>curious.</span>
+          Things That Keep Me <span>Curious.</span>
         </h1>
         <p>
           A few non-technical interests that keep my brain refreshed and give me

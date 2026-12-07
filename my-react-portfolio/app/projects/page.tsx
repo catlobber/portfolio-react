@@ -38,7 +38,7 @@ export default function ProjectsPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Projects I’m <span>proud of.</span>
+          Projects I’m <span>Proud Of.</span>
         </h1>
         <p>
           Coursework and team projects spanning computer vision, e-commerce,

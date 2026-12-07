@@ -11,7 +11,7 @@ export default function ContactPage() {
     <main className="page-main container">
       <div className="page-heading">
         <h1>
-          Have a question? <span><br />Let’s Connect!</span>
+          Have a question? <span>Let’s Connect!</span>
         </h1>
         <p>
           I’m happy to talk about software engineering, internships, projects,
